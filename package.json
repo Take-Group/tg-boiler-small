@@ -37,6 +37,7 @@
     "@emnapi/core": "1.11.3",
     "@emnapi/runtime": "1.11.3",
     "fast-uri": "3.1.9",
-    "css-what": "8.1.0"
+    "css-what": "8.1.0",
+    "domutils": "^4.1.2"
   }
 }
